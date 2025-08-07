@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="tests" name="SubmitOrderTest(failed)">
+    <classes>
+      <class name="rahulshettyacademy.tests.SubmitOrderTest">
+        <methods>
+          <include name="OrderHistoryTest"/>
+          <include name="submitOrder"/>
+          <include name="tearDown"/>
+          <include name="launchApplication"/>
+        </methods>
+      </class> <!-- rahulshettyacademy.tests.SubmitOrderTest -->
+    </classes>
+  </test> <!-- SubmitOrderTest(failed) -->
+  <test thread-count="5" parallel="tests" name="ErrorValidationsTest(failed)">
+    <classes>
+      <class name="rahulshettyacademy.tests.ErrorValidations">
+        <methods>
+          <include name="LoginErrorValidation"/>
+          <include name="ProductErrorValidation"/>
+          <include name="tearDown"/>
+          <include name="launchApplication"/>
+        </methods>
+      </class> <!-- rahulshettyacademy.tests.ErrorValidations -->
+    </classes>
+  </test> <!-- ErrorValidationsTest(failed) -->
+</suite> <!-- Failed suite [Suite] -->
